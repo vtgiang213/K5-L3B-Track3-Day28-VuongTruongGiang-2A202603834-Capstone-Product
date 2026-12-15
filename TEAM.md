@@ -1,7 +1,9 @@
 # Thành viên và phân công · Day 28 Track 3
 
-- Tên nhóm: Vương Trường Giang (cá nhân, MSHV gốc 2A202603834)
+- Tên nhóm: Vương Trường Giang
 - Mã nhóm: 2A202603834
+- Hình thức thực hiện: Cá nhân (đã được giảng viên cho phép).
+- Phân công: Vương Trường Giang (MSHV gốc 2A202603834) đảm nhiệm toàn bộ vai trò P1–P5.
 
 | Họ và tên | MSHV | Vai | Phần việc |
 | --- | --- | --- | --- |
