@@ -1,11 +1,11 @@
 # Thành viên và phân công · Day 28 Track 3
 
-- Tên nhóm:
-- Mã nhóm (ghi giống hệt trong `TEAM.txt`):
+- Tên nhóm: Vương Trường Giang (cá nhân, MSHV gốc 2A202603834)
+- Mã nhóm: 2A202603834
 
 | Họ và tên | MSHV | Vai | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| Vương Trường Giang | 2202603834 | P1–P5 | Kiểm thử, đo, quy lỗi, sửa sản phẩm và hồ sơ |
 
 | Mã | Vai | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
